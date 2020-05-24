@@ -8,4 +8,4 @@ Page → Add Content Row → Basic content
 
 ### Grid content
 
-Page → Add Content Row → Grid content
+Page → Add Content Row → Grid content → Add Grid Item
